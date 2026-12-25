@@ -19,15 +19,15 @@ I built this during my Java full-stack internship. Readers request books and a l
 </td>
 </tr>
 <tr>
-<td width="36%"><a href="https://github.com/Mohansai25-Prime/Projects"><img src="https://github.com/Mohansai25-Prime/Projects/raw/main/storefront.png" alt="ShopWaves sportswear storefront"></a></td>
+<td width="36%"><a href="https://github.com/Mohansai25-Prime/ShopWaves"><img src="https://github.com/Mohansai25-Prime/ShopWaves/raw/main/storefront.png" alt="ShopWaves sportswear storefront"></a></td>
 <td>
 
-### [ShopWaves](https://github.com/Mohansai25-Prime/Projects)
+### [ShopWaves](https://github.com/Mohansai25-Prime/ShopWaves)
 
 I led a team of four building a fashion storefront. Its cart keeps sizes separate, remembers items after a refresh and recalculates the total when delivery options change.
 
 **JavaScript · HTML · CSS · Web Storage API**  
-[Read the cart code](https://github.com/Mohansai25-Prime/Projects/blob/main/ShopWaves_Pro/cart.js) · [Try the cart](https://github.com/Mohansai25-Prime/Projects#try-the-cart)
+[Read the cart code](https://github.com/Mohansai25-Prime/ShopWaves/blob/main/ShopWaves_Pro/cart.js) · [Try the cart](https://github.com/Mohansai25-Prime/ShopWaves#try-the-cart)
 
 </td>
 </tr>

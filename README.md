@@ -6,7 +6,7 @@ I build web applications with **Java, Spring Boot and React**. I enjoy working t
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Mohansai25-Prime/library-management-system"><img src="https://github.com/Mohansai25-Prime/library-management-system/raw/main/library.png" alt="Library catalogue with an approved loan"></a></td>
+<td width="36%"><a href="https://mohansai25-prime.github.io/library-management-system/"><img src="https://github.com/Mohansai25-Prime/library-management-system/raw/main/library.png" alt="Library catalogue with an approved loan"></a></td>
 <td>
 
 ### [Library Management System](https://github.com/Mohansai25-Prime/library-management-system)
@@ -14,7 +14,7 @@ I build web applications with **Java, Spring Boot and React**. I enjoy working t
 I built this during my Java full-stack internship. Readers request books and a librarian approves loans. Each checkout or return updates the loan and the available copies in one transaction.
 
 **Java · Spring Boot · MySQL · React**  
-[Explore the API](https://github.com/Mohansai25-Prime/library-management-system/tree/main/src/main/java/com/library/librarymanagement/controller) · [Run locally](https://github.com/Mohansai25-Prime/library-management-system#run-locally)
+**[Live demo](https://mohansai25-prime.github.io/library-management-system/)** · [Explore the API](https://github.com/Mohansai25-Prime/library-management-system/tree/main/src/main/java/com/library/librarymanagement/controller) · [Run locally](https://github.com/Mohansai25-Prime/library-management-system#run-locally)
 
 </td>
 </tr>

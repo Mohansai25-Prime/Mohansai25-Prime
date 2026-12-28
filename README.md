@@ -4,7 +4,7 @@ I’m a **Java full-stack developer** based in India. I studied Computer Science
 
 I’m especially interested in how an application handles changes that affect more than one user. In my library project, I tested the same loan in separate reader and librarian sessions to verify that both users saw the correct status and available copy count.
 
-**[Visit my portfolio →](https://mohansai25-prime.github.io/)** &nbsp; <a href="https://github.com/Mohansai25-Prime/mohansai25-prime.github.io/raw/refs/heads/main/Mohan-Sai-Koppisetti-Resume.pdf"><img src="./download-resume.svg" width="172" height="36" align="middle" alt="Download Resume"></a>
+<a href="https://mohansai25-prime.github.io/"><img src="./visit-portfolio.svg" width="172" height="36" align="middle" alt="Visit my portfolio"></a> &nbsp; <a href="https://github.com/Mohansai25-Prime/mohansai25-prime.github.io/raw/refs/heads/main/Mohan-Sai-Koppisetti-Resume.pdf"><img src="./download-resume.svg" width="172" height="36" align="middle" alt="Download Resume"></a>
 
 ## Featured projects
 

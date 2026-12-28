@@ -1,6 +1,8 @@
 # Hi, I’m Mohan Sai Koppisetti
 
-I build web applications with **Java, Spring Boot and React**. I enjoy working through questions that come up in everyday software. What happens when two readers want the last copy of a book? How should a cart handle two sizes of the same shirt?
+I’m a **Java full-stack developer** based in India. I studied Computer Science and Engineering at Parul University with a specialization in Artificial Intelligence. During my internship at **Alpha Innovation**, I developed REST APIs with Spring Boot and connected them to a React client and a MySQL database.
+
+I’m especially interested in how an application handles changes that affect more than one user. In my library project, I tested the same loan in separate reader and librarian sessions to verify that both users saw the correct status and available copy count.
 
 **[Visit my portfolio →](https://mohansai25-prime.github.io/)**
 
@@ -13,7 +15,9 @@ I build web applications with **Java, Spring Boot and React**. I enjoy working t
 
 ### [Library Management System](https://github.com/Mohansai25-Prime/library-management-system)
 
-I built this during my Java full-stack internship. Readers request books and a librarian approves loans. Each checkout or return updates the loan and the available copies in one transaction.
+I developed a searchable catalogue and a borrowing workflow for readers and librarians. Readers can track requests and loan history, while librarians can add titles, approve loans and record returns.
+
+The API updates the loan record and inventory in a single transaction. The browser demo lets you switch roles and follow a loan from request to return using sample data.
 
 **Java · Spring Boot · MySQL · React**  
 **[Live demo](https://mohansai25-prime.github.io/library-management-system/)** · [Explore the API](https://github.com/Mohansai25-Prime/library-management-system/tree/main/src/main/java/com/library/librarymanagement/controller) · [Run locally](https://github.com/Mohansai25-Prime/library-management-system#run-locally)
@@ -26,7 +30,9 @@ I built this during my Java full-stack internship. Readers request books and a l
 
 ### [ShopWaves](https://github.com/Mohansai25-Prime/ShopWaves)
 
-I led a team of four building a fashion storefront. Its cart keeps sizes separate, remembers items after a refresh and recalculates the total when delivery options change.
+I led a **four-person team** building a responsive sportswear store with 12 products. I integrated the catalogue, product pages and cart so shoppers could carry their selections through checkout.
+
+The cart distinguishes items by product, size and style, saves selections in local storage and recalculates tax and delivery costs as the order changes. Checkout simulates an order without taking payment.
 
 **JavaScript · HTML · CSS · Web Storage API**  
 **[Live demo](https://mohansai25-prime.github.io/ShopWaves/)** · [Read the cart code](https://github.com/Mohansai25-Prime/ShopWaves/blob/main/ShopWaves_Pro/cart.js) · [Try the cart](https://github.com/Mohansai25-Prime/ShopWaves#try-the-cart)
@@ -37,4 +43,4 @@ I led a team of four building a fashion storefront. Its cart keeps sizes separat
 
 ## Beyond the web
 
-I’ve also built a **2D platformer in Unity and C#**, working on character movement, collisions and animation. I’m currently strengthening my Python skills as a foundation for machine learning.
+I built a **2D platformer in Unity and C#**, using Rigidbody2D for player physics and an Animator Controller to match animations to the character’s movement. I applied what I learned about jump timing and collisions in **Pixel Hop**, a JavaScript game you can play on the retro computer in my portfolio. I’m also strengthening my Python skills as a foundation for machine learning.

@@ -2,6 +2,8 @@
 
 I build web applications with **Java, Spring Boot and React**. I enjoy working through questions that come up in everyday software. What happens when two readers want the last copy of a book? How should a cart handle two sizes of the same shirt?
 
+**[Visit my portfolio →](https://mohansai25-prime.github.io/)**
+
 ## Featured projects
 
 <table>

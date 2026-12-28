@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 36" width="120" height="36" role="img" aria-label="Live Demo">
+  <rect x=".5" y=".5" width="119" height="35" rx="8" fill="#24221f" stroke="#837b70"/>
+  <g fill="none" stroke="#ff8d57" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 11h7v7m0-7L20 20m0-7h-3a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-3"/>
+  </g>
+  <text x="38" y="22.7" fill="#fffaf2" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="13.3">Live Demo</text>
+</svg>

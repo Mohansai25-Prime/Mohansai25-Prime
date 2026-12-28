@@ -19,8 +19,11 @@ I developed a searchable catalogue and a borrowing workflow for readers and libr
 
 The API updates the loan record and inventory in a single transaction. The browser demo lets you switch roles and follow a loan from request to return using sample data.
 
-**Java · Spring Boot · MySQL · React**  
-**[Live demo](https://mohansai25-prime.github.io/library-management-system/)** · [Explore the API](https://github.com/Mohansai25-Prime/library-management-system/tree/main/src/main/java/com/library/librarymanagement/controller) · [Run locally](https://github.com/Mohansai25-Prime/library-management-system#run-locally)
+**Java · Spring Boot · MySQL · React**
+
+<a href="https://github.com/Mohansai25-Prime/library-management-system"><img src="./github.svg" width="120" height="36" align="middle" alt="Library Management System on GitHub"></a> &nbsp; <a href="https://mohansai25-prime.github.io/library-management-system/"><img src="./live-demo.svg" width="120" height="36" align="middle" alt="Library Management System Live Demo"></a>
+
+[Explore the API](https://github.com/Mohansai25-Prime/library-management-system/tree/main/src/main/java/com/library/librarymanagement/controller) · [Run locally](https://github.com/Mohansai25-Prime/library-management-system#run-locally)
 
 </td>
 </tr>
@@ -34,8 +37,11 @@ I led a **four-person team** building a responsive sportswear store with 12 prod
 
 The cart distinguishes items by product, size and style, saves selections in local storage and recalculates tax and delivery costs as the order changes. Checkout simulates an order without taking payment.
 
-**JavaScript · HTML · CSS · Web Storage API**  
-**[Live demo](https://mohansai25-prime.github.io/ShopWaves/)** · [Read the cart code](https://github.com/Mohansai25-Prime/ShopWaves/blob/main/ShopWaves_Pro/cart.js) · [Try the cart](https://github.com/Mohansai25-Prime/ShopWaves#try-the-cart)
+**JavaScript · HTML · CSS · Web Storage API**
+
+<a href="https://github.com/Mohansai25-Prime/ShopWaves"><img src="./github.svg" width="120" height="36" align="middle" alt="ShopWaves on GitHub"></a> &nbsp; <a href="https://mohansai25-prime.github.io/ShopWaves/"><img src="./live-demo.svg" width="120" height="36" align="middle" alt="ShopWaves Live Demo"></a>
+
+[Read the cart code](https://github.com/Mohansai25-Prime/ShopWaves/blob/main/ShopWaves_Pro/cart.js) · [Try the cart](https://github.com/Mohansai25-Prime/ShopWaves#try-the-cart)
 
 </td>
 </tr>

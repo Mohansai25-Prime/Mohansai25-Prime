@@ -23,7 +23,7 @@ The API updates the loan record and inventory in a single transaction. The brows
 
 <a href="https://github.com/Mohansai25-Prime/library-management-system"><img src="./github.svg" width="120" height="36" align="middle" alt="Library Management System on GitHub"></a> &nbsp; <a href="https://mohansai25-prime.github.io/library-management-system/"><img src="./live-demo.svg" width="120" height="36" align="middle" alt="Library Management System Live Demo"></a>
 
-[Explore the API](https://github.com/Mohansai25-Prime/library-management-system/tree/main/src/main/java/com/library/librarymanagement/controller) · [Run locally](https://github.com/Mohansai25-Prime/library-management-system#run-locally)
+<a href="https://github.com/Mohansai25-Prime/library-management-system/tree/main/src/main/java/com/library/librarymanagement/controller"><img src="./explore-api.svg" width="120" height="36" align="middle" alt="Explore the API"></a> &nbsp; <a href="https://github.com/Mohansai25-Prime/library-management-system#run-locally"><img src="./run-locally.svg" width="120" height="36" align="middle" alt="Run locally"></a>
 
 </td>
 </tr>
@@ -41,7 +41,7 @@ The cart distinguishes items by product, size and style, saves selections in loc
 
 <a href="https://github.com/Mohansai25-Prime/ShopWaves"><img src="./github.svg" width="120" height="36" align="middle" alt="ShopWaves on GitHub"></a> &nbsp; <a href="https://mohansai25-prime.github.io/ShopWaves/"><img src="./live-demo.svg" width="120" height="36" align="middle" alt="ShopWaves Live Demo"></a>
 
-[Read the cart code](https://github.com/Mohansai25-Prime/ShopWaves/blob/main/ShopWaves_Pro/cart.js) · [Try the cart](https://github.com/Mohansai25-Prime/ShopWaves#try-the-cart)
+<a href="https://github.com/Mohansai25-Prime/ShopWaves/blob/main/ShopWaves_Pro/cart.js"><img src="./cart-code.svg" width="120" height="36" align="middle" alt="Read the cart code"></a> &nbsp; <a href="https://github.com/Mohansai25-Prime/ShopWaves#try-the-cart"><img src="./try-cart.svg" width="120" height="36" align="middle" alt="Try the cart"></a>
 
 </td>
 </tr>

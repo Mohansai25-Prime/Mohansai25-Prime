@@ -1,8 +1,13 @@
-# Hi, I’m Mohan Sai Koppisetti
+<p>
+<a href="https://mohansai25-prime.github.io/">
+  <picture>
+    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Mohansai25-Prime/Mohansai25-Prime/main/intro-compact.webp">
+    <img src="./intro.webp" width="100%" alt="Mohan Sai Koppisetti — Java full-stack developer working with Spring Boot, React and MySQL. Visit my portfolio.">
+  </picture>
+</a>
+</p>
 
-I’m a **Java full-stack developer** based in India. I studied Computer Science and Engineering at Parul University, where I specialized in Artificial Intelligence. During my internship at **Alpha Innovation**, I built a Spring Boot API and connected it to a React interface and a MySQL database.
-
-I’m interested in how applications handle simultaneous updates. I wrote tests to verify that only one reader can borrow the last copy of a book and that a cart keeps items added from two browser tabs.
+I’m **Mohan**, a Java full-stack developer based in India. I studied Computer Science and Engineering at **Parul University**, where I specialized in artificial intelligence.
 
 <p>
   <a href="https://mohansai25-prime.github.io/"><img src="./visit-portfolio.svg" width="172" height="36" alt="Visit my portfolio"></a>
@@ -11,13 +16,11 @@ I’m interested in how applications handle simultaneous updates. I wrote tests 
 
 ## Featured projects
 
-### [Library Management System](https://github.com/Mohansai25-Prime/library-management-system)
+<a id="library-management-system" href="https://github.com/Mohansai25-Prime/library-management-system"><img src="./library-preview.webp" width="100%" alt="Library Management System — librarian dashboard and mobile reader catalogue. View the repository."></a>
 
-**Java · Spring Boot · React · MySQL · H2**
+**Java · Spring Boot · React · MySQL**
 
-Readers can search the catalogue and track loans. Librarians can add titles, approve requests and record returns. I used database transactions to keep the loan history and available copy count in sync, even when two requests arrive together.
-
-In the **live demo**, request *The Odyssey* as a reader, then switch to Librarian to approve it. You can try both roles with sample data and no account.
+I built the **Library Management System** during my internship at **Alpha Innovation**. Readers request books and librarians manage loans and returns. I used database transactions to ensure that only one reader can borrow the last copy.
 
 <p>
   <a href="https://github.com/Mohansai25-Prime/library-management-system"><img src="./github.svg" width="120" height="36" alt="Library Management System on GitHub"></a>
@@ -27,19 +30,19 @@ In the **live demo**, request *The Odyssey* as a reader, then switch to Libraria
 </p>
 
 <details>
-<summary>Preview the librarian dashboard</summary>
+<summary>Try both roles in the demo</summary>
+
+The full application runs with MySQL or H2. The browser demo uses sample data and needs no account. As a **Reader**, request *The Odyssey*. Switch to **Librarian**, approve the request and watch the available count drop to zero. Record a return to put the book back on the shelf.
 
 [![Librarian view with The Odyssey checked out and no copies available](https://github.com/Mohansai25-Prime/library-management-system/raw/main/library.png)](https://mohansai25-prime.github.io/library-management-system/)
 
 </details>
 
-### [ShopWaves](https://github.com/Mohansai25-Prime/ShopWaves)
+<a id="shopwaves" href="https://github.com/Mohansai25-Prime/ShopWaves"><img src="./shopwaves-preview.webp" width="100%" alt="ShopWaves — sportswear storefront and mobile product catalogue. View the repository."></a>
 
 **JavaScript · HTML · CSS · IndexedDB**
 
-I led a **four-person team** building a sportswear store with 12 products. I connected the catalogue, product pages and checkout. The cart groups items by product, size and style. Each update runs in a single IndexedDB transaction so shoppers can use multiple tabs without losing items.
-
-In the **live demo**, add the red T-shirt in two sizes and compare standard and fast delivery. Checkout simulates an order without collecting payment.
+I led a **four-person team** building **ShopWaves**, a sportswear store with 12 products. I connected the catalogue, product pages and checkout. I also wrote tests to verify that the cart keeps both items when a shopper adds them in separate tabs.
 
 <p>
   <a href="https://github.com/Mohansai25-Prime/ShopWaves"><img src="./github.svg" width="120" height="36" alt="ShopWaves on GitHub"></a>
@@ -49,7 +52,9 @@ In the **live demo**, add the red T-shirt in two sizes and compare standard and 
 </p>
 
 <details>
-<summary>Preview the ShopWaves storefront</summary>
+<summary>Try the cart in the demo</summary>
+
+Add the red T-shirt in two sizes. The cart keeps each size on a separate line. Compare standard and fast delivery, then place a simulated order. The demo collects no payment.
 
 [![ShopWaves home page with the sportswear collection](https://github.com/Mohansai25-Prime/ShopWaves/raw/main/storefront.png)](https://mohansai25-prime.github.io/ShopWaves/)
 
@@ -57,4 +62,6 @@ In the **live demo**, add the red T-shirt in two sizes and compare standard and 
 
 ## Beyond the web
 
-I built a **2D platformer in Unity and C#** using Rigidbody2D for movement and an Animator Controller for character animations. I applied what I learned about jump timing and collisions in **Pixel Hop**, a browser game you can play on the retro computer in my portfolio. I’m also learning Python as a foundation for machine learning.
+I built a 2D platformer in **Unity and C#**. What I learned about jump timing and collisions went into **Pixel Hop**, a JavaScript game you can play on the retro computer in my portfolio. I’m also exploring machine learning with Python.
+
+<a href="https://mohansai25-prime.github.io/#about"><img src="./pixel-hop.svg" width="150" height="36" alt="Play Pixel Hop on my portfolio"></a>

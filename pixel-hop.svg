@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 36" width="150" height="36" role="img" aria-label="Play Pixel Hop">
+  <rect x=".5" y=".5" width="149" height="35" rx="8" fill="#24221f" stroke="#837b70"/>
+  <g transform="translate(12 6)" fill="none" stroke="#ff8d57" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 5h8c4 0 5 4 6 11 0 4-3 4-5 2l-2-2H9l-2 2c-2 2-5 2-5-2C3 9 4 5 8 5Z M6 11h4m-2-2v4m8-1h.1m2-2h.1"/>
+  </g>
+  <text x="43" y="22.7" fill="#fffaf2" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="13.3">Play Pixel Hop</text>
+</svg>

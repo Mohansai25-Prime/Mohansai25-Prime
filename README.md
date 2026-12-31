@@ -60,8 +60,28 @@ Add the red T-shirt in two sizes. The cart keeps each size on a separate line. C
 
 </details>
 
+<a id="orbit-salvage" href="https://github.com/Mohansai25-Prime/OrbitSalvage"><img src="./orbit-preview.webp" width="100%" alt="Orbit Salvage — space tug and cargo in a 2D gravity game. View the repository."></a>
+
+**Unity · C# · JavaScript · Canvas 2D**
+
+In **Orbit Salvage**, you pilot a tug through six sectors and tow cargo past planets and moving mines. I modeled the tether as a damped spring so a crate can swing around the ship and keep moving after release. I also wrote automated flight tests that complete every sector.
+
+<p>
+  <a href="https://github.com/Mohansai25-Prime/OrbitSalvage"><img src="./github.svg" width="120" height="36" alt="Orbit Salvage on GitHub"></a>
+  <a href="https://mohansai25-prime.github.io/OrbitSalvage/"><img src="./live-demo.svg" width="120" height="36" alt="Play Orbit Salvage in a browser"></a>
+  <a href="https://github.com/Mohansai25-Prime/OrbitSalvage/blob/main/Assets/Flight.cs"><img src="./flight-code.svg" width="120" height="36" alt="Read the flight simulation code"></a>
+  <a href="https://github.com/Mohansai25-Prime/OrbitSalvage/archive/refs/heads/main.zip"><img src="./unity-project.svg" width="120" height="36" alt="Download the Unity project ZIP"></a>
+</p>
+
+<details>
+<summary>Try a slingshot delivery</summary>
+
+Choose **Launch mission**, hold the mouse over the gold crate and press **Space** when the target turns cyan. Fly back toward the dock, then release the crate early and see if it coasts through the ring. On a phone, use **Tether** and **Release**.
+
+[![Three gravity wells and moving mines in the final sector](https://github.com/Mohansai25-Prime/OrbitSalvage/raw/main/flight.webp)](https://mohansai25-prime.github.io/OrbitSalvage/)
+
+</details>
+
 ## Beyond the web
 
-I built a 2D platformer in **Unity and C#**. What I learned about jump timing and collisions went into **Pixel Hop**, a JavaScript game you can play on the retro computer in my portfolio. I’m also exploring machine learning with Python.
-
-<a href="https://mohansai25-prime.github.io/#about"><img src="./pixel-hop.svg" width="150" height="36" alt="Play Pixel Hop on my portfolio"></a>
+My first Unity platformer taught me about character movement, collisions and jump timing. I’m now exploring machine learning with Python.

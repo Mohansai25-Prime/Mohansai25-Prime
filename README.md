@@ -64,7 +64,7 @@ Add the red T-shirt in two sizes. The cart keeps each size on a separate line. C
 
 **Unity · C# · JavaScript · Canvas 2D**
 
-In **Orbit Salvage**, you pilot a tug through twelve sectors. Later missions add cargo scanners, solar currents and moving docks with timed openings. I modeled the tether as a damped spring so a crate can swing around the ship and keep moving after release. I also wrote automated flight tests that complete every sector.
+In **Orbit Salvage**, you pilot a tug through 18 sectors, dodging orbiting debris and timing power-ups to bring cargo home. I modeled the tether as a damped spring so a crate can swing around the ship and keep moving after release. In the final fight, that same mechanic lets you launch cores at the Warden. Automated flight tests complete every sector.
 
 <p>
   <a href="https://github.com/Mohansai25-Prime/OrbitSalvage"><img src="./github.svg" width="120" height="36" alt="Orbit Salvage on GitHub"></a>
@@ -78,7 +78,7 @@ In **Orbit Salvage**, you pilot a tug through twelve sectors. Later missions add
 
 Choose **Launch mission**, hold the mouse over the gold crate and press **Space** when the target turns cyan. Fly back toward the dock, then release the crate early and see if it coasts through the ring. On a phone, use **Tether** and **Release**.
 
-[![Four crates, a solar current and a moving dock in the final sector](https://github.com/Mohansai25-Prime/OrbitSalvage/raw/main/outer-rim.webp)](https://mohansai25-prime.github.io/OrbitSalvage/)
+[![The Warden targets a salvage tug carrying a gold core in the final sector](https://github.com/Mohansai25-Prime/OrbitSalvage/raw/main/warden.webp)](https://mohansai25-prime.github.io/OrbitSalvage/)
 
 </details>
 

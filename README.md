@@ -60,11 +60,13 @@ Add the red T-shirt in two sizes. The cart keeps each size on a separate line. C
 
 </details>
 
-<a id="orbit-salvage" href="https://github.com/Mohansai25-Prime/OrbitSalvage"><img src="./orbit-preview.webp" width="100%" alt="Orbit Salvage — space tug and cargo in a 2D gravity game. View the repository."></a>
+<a id="orbit-salvage" href="https://github.com/Mohansai25-Prime/OrbitSalvage"><img src="./orbit-preview.webp" width="100%" alt="Orbit Salvage — the Warden targets a tug carrying a gold core in sector 18. View the repository."></a>
 
 **Unity · C# · JavaScript · Canvas 2D**
 
-In **Orbit Salvage**, you pilot a tug through 18 sectors, dodging orbiting debris and timing power-ups to bring cargo home. I modeled the tether as a damped spring so a crate can swing around the ship and keep moving after release. In the final fight, that same mechanic lets you launch cores at the Warden. Automated flight tests complete every sector.
+I built **Orbit Salvage**, a gravity game with **18 sectors across three chapters**. I modeled the magnetic tether as a damped spring so a crate can swing around a planet and coast into a moving dock after release. In the final battle, players use that same maneuver to launch cores at the Warden.
+
+Solar currents flare beside the ship or cargo just before pushing it back. Collecting stars unlocks more equipment in the Hangar, with **four ships and four powers** to choose from. Automated routes earned **all 54 stars** in both the C# simulation and the JavaScript version.
 
 <p>
   <a href="https://github.com/Mohansai25-Prime/OrbitSalvage"><img src="./github.svg" width="120" height="36" alt="Orbit Salvage on GitHub"></a>
@@ -73,12 +75,34 @@ In **Orbit Salvage**, you pilot a tug through 18 sectors, dodging orbiting debri
   <a href="https://github.com/Mohansai25-Prime/OrbitSalvage/archive/refs/heads/main.zip"><img src="./unity-project.svg" width="120" height="36" alt="Download the Unity project ZIP"></a>
 </p>
 
+<p>
+  <a href="./orbit-scanner.webp"><img src="./orbit-scanner.webp" width="49%" alt="Sector 12. A tethered crate crosses a downdraft on the way to the scanner and timed dock."></a>
+  <a href="./orbit-hangar.webp"><img src="./orbit-hangar.webp" width="49%" alt="The Hangar with all 54 stars, four ships and four powers unlocked."></a>
+</p>
+
+<details>
+<summary>See the solar currents and the Warden fight</summary>
+
+**Sector 3 · Twin wells**
+
+Watch the edge beside the tug. A local flare warns you before the current pushes inward. A drifting crate can trigger its own surge at the same time.
+
+[![A solar flare builds beside the ship at the upper edge in Twin wells](./orbit-surge.webp)](./orbit-surge.webp)
+
+**Sector 18 · The Warden**
+
+The Warden adds a beam after each hit. In the third phase, time the Titan’s shield to carry the last core through a volley.
+
+[![Titan towing a core with Shield active as the Warden fires three beams](./orbit-flight.webp)](./orbit-flight.webp)
+
+</details>
+
 <details>
 <summary>Try a slingshot delivery</summary>
 
-Choose **Launch mission**, hold the mouse over the gold crate and press **Space** when the target turns cyan. Fly back toward the dock, then release the crate early and see if it coasts through the ring. On a phone, use **Tether** and **Release**.
+Choose **Launch mission** and start the level. Hold the left mouse button over a gold crate to fly toward it. Press **Space** when the target turns cyan. Turn toward the dock, then press **Space** again to let the crate coast through the ring. On a phone, steer with one finger and tap **Tether** or **Release** with the other.
 
-[![The Warden targets a salvage tug carrying a gold core in the final sector](https://github.com/Mohansai25-Prime/OrbitSalvage/raw/main/warden.webp)](https://mohansai25-prime.github.io/OrbitSalvage/)
+Animated tips introduce new mechanics before launch. You can hide each tip separately, review it from the pause menu, and adjust music and sound effects independently.
 
 </details>
 
